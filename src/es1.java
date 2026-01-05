@@ -1,3 +1,5 @@
+import java.util.Arrays;
+
 public class es1 {
 
 
@@ -35,6 +37,10 @@ public class es1 {
         String concatenaElementi = concatena("ciao", 3);
         System.out.println(concatenaElementi);
 
+        String[] iniziali = {"uno", "due", "tre", "quattro", "cinque"};
+        String[] arrayFinale = inserisciInArray(iniziali, "Nuovo");
+
+        System.out.println(Arrays.toString(arrayFinale));
 
     }
 
