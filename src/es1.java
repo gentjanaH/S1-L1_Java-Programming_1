@@ -16,7 +16,15 @@ public class es1 {
 
     public static String[] inserisciInArray(String[] elements, String addStr) {
 
-        return elements;
+        String[] risultato = new String[6];
+        risultato[0] = elements[0];
+        risultato[1] = elements[1];
+        risultato[2] = addStr;
+        risultato[3] = elements[2];
+        risultato[4] = elements[3];
+        risultato[5] = elements[4];
+
+        return risultato;
     }
 
     public static void main(String[] args) {
@@ -26,6 +34,8 @@ public class es1 {
 
         String concatenaElementi = concatena("ciao", 3);
         System.out.println(concatenaElementi);
+
+
     }
 
 
